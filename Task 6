@@ -1,0 +1,22 @@
+with open("telebeler.txt", "w") as f:
+    f.write('əli 90\nvəli 80\nələkbər 100')
+
+c = []
+d = []
+a = []
+
+with open("telebeler.txt", "r") as f:
+    for i in f:
+        c.append(i.strip())
+print(c)
+
+for i in c:
+    d.append((i.split())[0])
+    a.append((i.split())[1])
+
+a.sort()
+a.reverse()
+z = a[:]
+
+for i in range(len(z)):
+    print(z[i], d[a.index(z[i])])
